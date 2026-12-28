@@ -1,5 +1,5 @@
-const CACHE = 'wanderjar-shell-v4';
-const SHELL = ['./', './index.html', './manifest.json'];
+const CACHE = 'wanderjar-shell-v5';
+const SHELL = ['./', './index.html', './manifest.json', './icon-v2-192.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)));
   self.skipWaiting();
