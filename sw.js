@@ -1,4 +1,4 @@
-const CACHE = 'baraja-shell-v1';
+const CACHE = 'baraja-shell-v2';
 const SHELL = ['./', './index.html', './manifest.json', './icon-v3-192.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)));
