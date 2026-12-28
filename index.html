@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0E0B10">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
-<title>Wander Jar</title>
+<title>Baraja</title>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" href="icon-v2-192.png">
 <link rel="apple-touch-icon" href="maskable-v2-192.png">
@@ -26,14 +26,14 @@ html,body{margin:0;height:100%;background:#0E0B10;color:#F4EEF6;font:14px/1.5 ui
 <body>
 <div id="splash">
 <img src="icon-v2-192.png" width="120" height="120" alt="">
-<p id="msg">cargando wander jar…</p>
-<a id="open" href="https://script.google.com/macros/s/AKfycbzThC3l_AVP2Sy4PB4Fz8o3kTmuyCqTgx2u3iBPIc_6qXGl68saYXCwxpDCUBqrL49q/exec">Abrir Wander Jar</a>
+<p id="msg">cargando la baraja…</p>
+<a id="open" href="https://script.google.com/macros/s/AKfycbzThC3l_AVP2Sy4PB4Fz8o3kTmuyCqTgx2u3iBPIc_6qXGl68saYXCwxpDCUBqrL49q/exec">Abrir Baraja</a>
 </div>
-<iframe id="app" title="Wander Jar" allow="geolocation *"></iframe>
+<iframe id="app" title="Baraja" allow="geolocation *"></iframe>
 <script>
 (() => {
   const demo = /[?&]demo\b/.test(location.search);
-  // Android "Share → Wander Jar" lands here with the link in ?url= or inside ?text=.
+  // Android "Share → Baraja" lands here with the link in ?url= or inside ?text=.
   const q = new URLSearchParams(location.search);
   const shared = ((q.get('url') || '') + ' ' + (q.get('text') || '')).match(/https?:\/\/\S+/);
   const EXEC = document.getElementById('open').href + (demo ? '?demo=1' : shared ? '?share=' + encodeURIComponent(shared[0]) : '');
@@ -73,7 +73,7 @@ html,body{margin:0;height:100%;background:#0E0B10;color:#F4EEF6;font:14px/1.5 ui
   setTimeout(() => {
     if (ready) return;
     save('direct');
-    document.getElementById('msg').textContent = 'abriendo wander jar…';
+    document.getElementById('msg').textContent = 'abriendo la baraja…';
     location.replace(EXEC);
   }, 7000);
 })();
