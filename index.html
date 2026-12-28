@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -26,8 +26,8 @@ html,body{margin:0;height:100%;background:#0E0B10;color:#F4EEF6;font:14px/1.5 ui
 <body>
 <div id="splash">
 <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 3h10M8 3v3c-2 1-3 2.500-3 5v7a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-7c0-2.500-1-4-3-5V3"/></svg>
-<p id="msg">loading wander jar…</p>
-<a id="open" href="https://script.google.com/macros/s/AKfycbzThC3l_AVP2Sy4PB4Fz8o3kTmuyCqTgx2u3iBPIc_6qXGl68saYXCwxpDCUBqrL49q/exec">Open Wander Jar</a>
+<p id="msg">cargando wander jar…</p>
+<a id="open" href="https://script.google.com/macros/s/AKfycbzThC3l_AVP2Sy4PB4Fz8o3kTmuyCqTgx2u3iBPIc_6qXGl68saYXCwxpDCUBqrL49q/exec">Abrir Wander Jar</a>
 </div>
 <iframe id="app" title="Wander Jar" allow="geolocation *"></iframe>
 <script>
@@ -69,7 +69,7 @@ html,body{margin:0;height:100%;background:#0E0B10;color:#F4EEF6;font:14px/1.5 ui
   setTimeout(() => {
     if (ready) return;
     save('direct');
-    document.getElementById('msg').textContent = 'opening wander jar…';
+    document.getElementById('msg').textContent = 'abriendo wander jar…';
     location.replace(EXEC);
   }, 7000);
 })();
