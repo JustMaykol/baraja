@@ -33,7 +33,11 @@ html,body{margin:0;height:100%;background:#0E0B10;color:#F4EEF6;font:14px/1.5 ui
 <script>
 (() => {
   const demo = /[?&]demo\b/.test(location.search);
-  const EXEC = document.getElementById('open').href + (demo ? '?demo=1' : '');
+  // Android "Share → Wander Jar" lands here with the link in ?url= or inside ?text=.
+  const q = new URLSearchParams(location.search);
+  const shared = ((q.get('url') || '') + ' ' + (q.get('text') || '')).match(/https?:\/\/\S+/);
+  const EXEC = document.getElementById('open').href + (demo ? '?demo=1' : shared ? '?share=' + encodeURIComponent(shared[0]) : '');
+  if (shared) history.replaceState(null, '', location.pathname);
   const app = document.getElementById('app'), splash = document.getElementById('splash');
   const KEY = 'wanderjar-open-mode', WEEK = 7 * 864e5;
   let saved = null;
